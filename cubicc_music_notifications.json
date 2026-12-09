@@ -3,7 +3,7 @@
     "url": "https://thecub.netlify.app/tv",
     "title": "I Also Built CubeTV!",
     "contents": "Enjoying Cubic Music? ❤️ I've also developed an app for watching movies and series on Android and TV! It's one of my own apps, not a sponsored ad. Give it a try and see what I've been building! 🔥",
-    "show": true,
+    "show": false,
     "show_image": true,
     "show_text": true,
     "version": "v3.0.1",
