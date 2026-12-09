@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 3,
+  "refreshIntervalMinutes": 5,
+
+  "membership": {
+    "enabled": true,
+    "allowNewPurchases": true,
+    "allowRenewals": true,
+    "preserveExistingAccess": true
+  },
+
+  "providers": [
+    {
+      "id": "chaime",
+      "name": "Chaime",
+      "enabled": true,
+      "purpose": "membership",
+      "checkoutUrl": "https://www.chaime.co.ke/forthalgorith/membership"
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle",
+      "enabled": false,
+      "purpose": "membership",
+      "checkoutUrl": null
+    },
+    {
+      "id": "kofi",
+      "name": "Ko-fi",
+      "enabled": true,
+      "purpose": "voluntary_support",
+      "checkoutUrl": "https://ko-fi.com/noventra"
+    }
+  ],
+
+  "externalStores": [
+    {
+      "id": "noventra",
+      "name": "Noventra Digital",
+      "platform": "Payhip",
+      "enabled": true,
+      "purpose": "digital_artwork",
+      "storeUrl": "https://payhip.com/noventra1"
+    }
+  ],
+
+  "security": {
+    "requireHttps": true,
+    "requireServerVerification": true,
+    "allowCachedCheckout": false
+  }
+}
